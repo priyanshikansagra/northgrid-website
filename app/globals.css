@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html { scroll-behavior: auto; }
+body { @apply bg-paper text-ink font-body antialiased; }
+:focus-visible { outline: 3px solid #2B4BFF; outline-offset: 3px; }
+.line { display: block; overflow: hidden; padding-bottom: .08em; }
